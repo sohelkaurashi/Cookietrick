@@ -26,8 +26,11 @@ jobs:
 
       - name: Prepare web folder
         run: |
-          mkdir -p www
-          cp Index.html www/index.html
+                      mkdir -p www
+            cp Index.html www/index.html
+            cp app.js www/
+            cp style.css www/
+
           cp app.js www/
           cp style.css www/
 
